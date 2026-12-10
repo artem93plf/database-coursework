@@ -1,0 +1,7 @@
+{
+  "t01_atomic_withdraw": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  }
+}
