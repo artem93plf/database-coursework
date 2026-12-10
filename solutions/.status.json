@@ -18,5 +18,10 @@
     "passed": true,
     "failed_variants": 0,
     "total_variants": 53
+  },
+  "t09_conflict_operations": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
   }
 }
