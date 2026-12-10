@@ -23,5 +23,10 @@
     "passed": true,
     "failed_variants": 0,
     "total_variants": 53
+  },
+  "t08_jar_version_column": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
   }
 }
