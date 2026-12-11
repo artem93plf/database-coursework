@@ -53,5 +53,10 @@
     "passed": true,
     "failed_variants": 0,
     "total_variants": 53
+  },
+  "t12_function_operator_share": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
   }
 }
