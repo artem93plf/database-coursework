@@ -1,0 +1,62 @@
+{
+  "t01_index_product_title": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t02_index_seller_feed": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t03_index_category_covering": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t04_index_published_only": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t05_index_email_hash": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t06_index_email_lower": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t07_index_unique_seller_title": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t08_drop_redundant_index": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t09_published_expensive": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t12_customer_by_email": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t10_verified_sellers_products": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  },
+  "t11_paid_orders_by_category": {
+    "passed": true,
+    "failed_variants": 0,
+    "total_variants": 53
+  }
+}
